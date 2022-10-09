@@ -2,7 +2,8 @@
 
 ## Line blame
 
-![Screen_Recording_2022-10-08_at_8_35_38_PM_AdobeExpress](https://user-images.githubusercontent.com/25164326/194732306-2216ebe3-91c3-41b0-b282-49e27f75e439.gif)
+![Screen_Recording_2022-10-08_at_8_51_51_PM_AdobeExpress (1)](https://user-images.githubusercontent.com/25164326/194732601-1a90ebbb-a46c-4650-87ad-f9eb5a7770ac.gif)
+
 
 ## Authorship Code Lens
 
