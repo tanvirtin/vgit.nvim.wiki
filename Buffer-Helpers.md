@@ -1,7 +1,4 @@
-# Buffer Helpers
-
 `VGit` provides various visual cues to track everything that is happening with your git repositories.
-
 
 ## Authorship Code Lens
 
